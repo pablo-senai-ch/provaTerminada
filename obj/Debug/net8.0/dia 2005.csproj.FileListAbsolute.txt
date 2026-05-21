@@ -1,0 +1,15 @@
+C:\Users\486568624\Documents\dia 2005\obj\Debug\net8.0\dia 2005.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\486568624\Documents\dia 2005\obj\Debug\net8.0\dia 2005.AssemblyInfoInputs.cache
+C:\Users\486568624\Documents\dia 2005\obj\Debug\net8.0\dia 2005.AssemblyInfo.cs
+C:\Users\486568624\Documents\dia 2005\obj\Debug\net8.0\dia 2005.csproj.CoreCompileInputs.cache
+C:\Users\486568624\Documents\dia 2005\bin\Debug\net8.0\dia 2005.exe
+C:\Users\486568624\Documents\dia 2005\bin\Debug\net8.0\dia 2005.deps.json
+C:\Users\486568624\Documents\dia 2005\bin\Debug\net8.0\dia 2005.runtimeconfig.json
+C:\Users\486568624\Documents\dia 2005\bin\Debug\net8.0\dia 2005.dll
+C:\Users\486568624\Documents\dia 2005\bin\Debug\net8.0\dia 2005.pdb
+C:\Users\486568624\Documents\dia 2005\obj\Debug\net8.0\dia 2005.dll
+C:\Users\486568624\Documents\dia 2005\obj\Debug\net8.0\refint\dia 2005.dll
+C:\Users\486568624\Documents\dia 2005\obj\Debug\net8.0\dia 2005.pdb
+C:\Users\486568624\Documents\dia 2005\obj\Debug\net8.0\dia 2005.genruntimeconfig.cache
+C:\Users\486568624\Documents\dia 2005\obj\Debug\net8.0\ref\dia 2005.dll
+C:\Users\486568624\Documents\dia 2005\obj\Debug\net8.0\dia 2005.sourcelink.json
